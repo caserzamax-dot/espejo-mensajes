@@ -1,0 +1,64 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2761
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="es">\
+<head>\
+  <meta charset="UTF-8">\
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">\
+  <title>Mensaje para ti</title>\
+\
+  <style>\
+    body \{\
+      margin: 0;\
+      height: 100vh;\
+      display: flex;\
+      justify-content: center;\
+      align-items: center;\
+      background: #fff6f0;\
+      font-family: 'Arial', sans-serif;\
+      text-align: center;\
+    \}\
+\
+    .mensaje \{\
+      font-size: 2.5rem;\
+      color: #333;\
+      padding: 20px;\
+    \}\
+\
+    .firma \{\
+      margin-top: 20px;\
+      font-size: 1rem;\
+      color: #777;\
+    \}\
+  </style>\
+</head>\
+<body>\
+\
+  <div>\
+    <div class="mensaje" id="mensaje"></div>\
+    <div class="firma">\uc0\u55357 \u56475  Este mensaje es para ti</div>\
+  </div>\
+\
+  <script>\
+    const frases = [\
+      "\uc0\u10024  Qu\'e9 bien te ves hoy \u10024 ",\
+      "\uc0\u55357 \u56475  Qu\'e9 buen outfit \u55357 \u56475 ",\
+      "\uc0\u55356 \u57119  Est\'e1s brillando \u10024 ",\
+      "\uc0\u55357 \u56613  Te ves incre\'edble \u55357 \u56613 ",\
+      "\uc0\u55357 \u56842  Sonr\'ede, te queda perfecto \u55357 \u56842 ",\
+      "\uc0\u55357 \u56491  Hoy te ves espectacular \u55357 \u56491 ",\
+      "\uc0\u55356 \u57096  Tu energ\'eda se nota \u55356 \u57096 "\
+    ];\
+\
+    const fraseAleatoria = frases[Math.floor(Math.random() * frases.length)];\
+    document.getElementById("mensaje").innerText = fraseAleatoria;\
+  </script>\
+\
+</body>\
+</html>\
+}
